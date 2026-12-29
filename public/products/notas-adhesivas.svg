@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Pack de notas adhesivas">
+  <rect width="160" height="120" rx="8" fill="#e7f1ff"/>
+  <rect x="56" y="34" width="48" height="48" rx="2" fill="#ffd43b" transform="rotate(-8 80 58)"/>
+  <rect x="60" y="30" width="48" height="48" rx="2" fill="#69db7c" transform="rotate(4 84 54)"/>
+  <rect x="54" y="40" width="48" height="48" rx="2" fill="#74c0fc" transform="rotate(-2 78 64)"/>
+</svg>

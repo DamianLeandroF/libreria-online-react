@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Caja de clips">
+  <rect width="160" height="120" rx="8" fill="#e7f1ff"/>
+  <rect x="46" y="40" width="68" height="50" rx="4" fill="#6c757d"/>
+  <rect x="46" y="40" width="68" height="14" rx="4" fill="#495057"/>
+  <path d="M68 28v22a4 4 0 0 0 8 0V24a7 7 0 0 0-14 0v26" fill="none" stroke="#adb5bd" stroke-width="3"/>
+  <path d="M90 26v26" fill="none" stroke="#adb5bd" stroke-width="3" stroke-linecap="round"/>
+</svg>

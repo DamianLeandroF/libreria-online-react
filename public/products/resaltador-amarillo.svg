@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Resaltador amarillo">
+  <rect width="160" height="120" rx="8" fill="#e7f1ff"/>
+  <rect x="54" y="30" width="52" height="62" rx="8" fill="#ffd60a"/>
+  <rect x="54" y="30" width="52" height="16" rx="6" fill="#e0b800"/>
+  <rect x="62" y="92" width="36" height="8" rx="2" fill="#f2c94c"/>
+  <path d="M60 56h40M60 68h30" stroke="#fff3b0" stroke-width="3" stroke-linecap="round"/>
+</svg>

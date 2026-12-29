@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Carpeta archivadora">
+  <rect width="160" height="120" rx="8" fill="#e7f1ff"/>
+  <rect x="40" y="26" width="80" height="72" rx="4" fill="#8a5a2b"/>
+  <rect x="44" y="30" width="72" height="64" rx="2" fill="#c89b62"/>
+  <circle cx="72" cy="48" r="4" fill="#5c3a1a"/>
+  <circle cx="88" cy="48" r="4" fill="#5c3a1a"/>
+  <rect x="62" y="62" width="36" height="20" rx="2" fill="#ffffff"/>
+</svg>

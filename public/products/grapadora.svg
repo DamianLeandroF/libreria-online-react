@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Grapadora de escritorio">
+  <rect width="160" height="120" rx="8" fill="#e7f1ff"/>
+  <path d="M42 70h76a8 8 0 0 0 0-16H58L42 70z" fill="#d6336c"/>
+  <rect x="42" y="70" width="76" height="10" rx="3" fill="#a61e4d"/>
+  <rect x="66" y="88" width="28" height="6" rx="2" fill="#868e96"/>
+  <rect x="98" y="54" width="12" height="4" rx="2" fill="#ffffff"/>
+</svg>

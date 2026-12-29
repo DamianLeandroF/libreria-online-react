@@ -1,0 +1,10 @@
+{
+  "cuaderno-a4": { "name": "Cuaderno A4 rayado", "category": "papeleria", "price": 3.5, "stock": 40, "image": "/products/cuaderno-a4.svg", "description": "Cuaderno de 96 hojas con tapa dura y lomo cosido." },
+  "boligrafo-azul": { "name": "Bolígrafo azul", "category": "papeleria", "price": 0.8, "stock": 200, "image": "/products/boligrafo-azul.svg", "description": "Trazo medio y tinta de secado rápido." },
+  "resaltador-amarillo": { "name": "Resaltador amarillo", "category": "papeleria", "price": 1.2, "stock": 75, "image": "/products/resaltador-amarillo.svg", "description": "Punta biselada para marcar textos sin tapar la letra." },
+  "carpeta-archivadora": { "name": "Carpeta archivadora", "category": "archivo", "price": 4.9, "stock": 25, "image": "/products/carpeta-archivadora.svg", "description": "Carpeta de cartón con 4 anillas y capacidad para 250 hojas." },
+  "caja-de-clips": { "name": "Caja de clips", "category": "oficina", "price": 1.5, "stock": 60, "image": "/products/caja-de-clips.svg", "description": "Caja de 100 clips metálicos niquelados." },
+  "grapadora": { "name": "Grapadora de escritorio", "category": "oficina", "price": 12.9, "stock": 10, "image": "/products/grapadora.svg", "description": "Grapadora de metal para hasta 20 hojas." },
+  "calculadora-cientifica": { "name": "Calculadora científica", "category": "tecnologia", "price": 24.5, "stock": 8, "image": "/products/calculadora-cientifica.svg", "description": "Calculadora con funciones trigonométricas y pantalla de dos líneas." },
+  "notas-adhesivas": { "name": "Pack de notas adhesivas", "category": "oficina", "price": 2.7, "stock": 0, "image": "/products/notas-adhesivas.svg", "description": "Pack de 5 blocs de notas adhesivas de colores." }
+}
