@@ -74,7 +74,7 @@ main.container { flex: 1; padding-block: 40px 64px; }
 .hero img { width: 100%; max-width: 480px; justify-self: end; }
 .item-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 36px 24px; }
 .item { display: block; text-decoration: none; }
-.item img, .detail > img { width: 100%; border-radius: var(--radius); }
+.item img, .detail > img { width: 100%; border: 1px solid #dee2e6; border-radius: var(--radius); }
 .item h2 { margin: 12px 0 2px; font-size: 1.0625rem; }
 .item img { transition: transform .2s ease-out; }
 .item:hover h2 { text-decoration: underline; }
