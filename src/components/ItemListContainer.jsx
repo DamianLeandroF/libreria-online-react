@@ -4,6 +4,7 @@ import { useAsync } from '../hooks/useAsync';
 import { usePageTitle } from '../hooks/usePageTitle';
 import { getProducts } from '../services/products';
 import { getCategoryName } from '../utils/categories';
+import Hero from './Hero';
 import ItemList from './ItemList';
 import Loader from './Loader';
 import Message from './Message';
@@ -12,11 +13,16 @@ export default function ItemListContainer() {
   const { categoryId } = useParams();
   const loadProducts = useCallback(() => getProducts(categoryId), [categoryId]);
   const { status, data: products, retry } = useAsync(loadProducts);
-  const title = categoryId ? getCategoryName(categoryId) ?? 'Categoría' : 'Todo para tu escritorio';
-  usePageTitle(categoryId ? title : '');
+  const title = categoryId ? getCategoryName(categoryId) ?? 'Categoría' : '';
+  usePageTitle(title);
 
   if (status === 'loading') {
-    return <Loader>Cargando productos…</Loader>;
+    return (
+      <>
+        {!categoryId && <Hero />}
+        <Loader>Cargando productos…</Loader>
+      </>
+    );
   }
   if (status === 'error') {
     return (
@@ -39,9 +45,9 @@ export default function ItemListContainer() {
     );
   }
   return (
-    <section>
-      <h1>{title}</h1>
+    <>
+      {categoryId ? <h1>{title}</h1> : <Hero />}
       <ItemList products={products} />
-    </section>
+    </>
   );
 }

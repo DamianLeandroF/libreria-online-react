@@ -48,7 +48,11 @@ export default function Checkout() {
 
   if (orderId) {
     return (
-      <Message title="¡Gracias por tu compra!" action={<Link className="button" to="/">Volver al catálogo</Link>}>
+      <Message
+        title="¡Gracias por tu compra!"
+        image="/images/pedido-listo.svg"
+        action={<Link className="button" to="/">Volver al catálogo</Link>}
+      >
         Tu orden quedó registrada con el ID <strong className="order-id">{orderId}</strong>
       </Message>
     );
@@ -79,10 +83,11 @@ export default function Checkout() {
         <aside className="order-summary">
           <h2>Tu pedido</h2>
           <ul>
-            {items.map(({ id, name, quantity, price }) => (
+            {items.map(({ id, name, image, quantity, price }) => (
               <li key={id}>
+                <img src={image} alt="" width="64" height="48" />
                 <span>{quantity} × {name}</span>
-                <span>{formatPrice(price * quantity)}</span>
+                <span className="order-price">{formatPrice(price * quantity)}</span>
               </li>
             ))}
           </ul>

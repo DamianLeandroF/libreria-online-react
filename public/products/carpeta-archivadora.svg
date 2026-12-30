@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Carpeta archivadora">
-  <rect width="160" height="120" rx="8" fill="#e7f1ff"/>
-  <rect x="40" y="26" width="80" height="72" rx="4" fill="#8a5a2b"/>
-  <rect x="44" y="30" width="72" height="64" rx="2" fill="#c89b62"/>
-  <circle cx="72" cy="48" r="4" fill="#5c3a1a"/>
-  <circle cx="88" cy="48" r="4" fill="#5c3a1a"/>
-  <rect x="62" y="62" width="36" height="20" rx="2" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Carpeta archivadora">
+<rect width="320" height="240" fill="#fbeed3"/>
+<ellipse cx="160" cy="206" rx="92" ry="9" fill="#212529" opacity=".1"/>
+<path d="M168 44l62 10v136l-62 14z" fill="#fff"/><path d="M174 40l70 12v144l-70 12z" fill="#c9843a"/><path d="M182 58l54 9v114l-54 10z" fill="#dc9c55"/>
+<rect x="104" y="36" width="70" height="172" rx="4" fill="#a7662a"/><rect x="114" y="54" width="50" height="66" rx="3" fill="#fff"/><path d="M122 70h34M122 82h34M122 94h22" stroke="#a7662a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="139" cy="168" r="15" fill="#e9ecef"/><circle cx="139" cy="168" r="9" fill="#5c3513"/><path d="M104 200h70v8h-70z" fill="#ced4da"/>
 </svg>

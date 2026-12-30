@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Pack de notas adhesivas">
-  <rect width="160" height="120" rx="8" fill="#e7f1ff"/>
-  <rect x="56" y="34" width="48" height="48" rx="2" fill="#ffd43b" transform="rotate(-8 80 58)"/>
-  <rect x="60" y="30" width="48" height="48" rx="2" fill="#69db7c" transform="rotate(4 84 54)"/>
-  <rect x="54" y="40" width="48" height="48" rx="2" fill="#74c0fc" transform="rotate(-2 78 64)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Pack de notas adhesivas">
+<rect width="320" height="240" fill="#ebe6f7"/>
+<ellipse cx="160" cy="206" rx="92" ry="9" fill="#212529" opacity=".1"/>
+<rect x="70" y="92" width="92" height="92" rx="3" fill="#d6336c" transform="rotate(-16 116 138)"/><rect x="160" y="92" width="92" height="92" rx="3" fill="#2f6fde" transform="rotate(15 206 138)"/>
+<rect x="84" y="60" width="92" height="92" rx="3" fill="#38a169" transform="rotate(-8 130 106)"/><rect x="146" y="56" width="92" height="92" rx="3" fill="#fd8c3c" transform="rotate(9 192 102)"/>
+<path d="M112 84h98v76l-22 22h-76z" fill="#ffd43b"/><path d="M210 160h-22v22z" fill="#d9a400"/><path d="M112 84h98v13h-98z" fill="#f5c211"/><path d="M126 116h68M126 132h68M126 148h42" stroke="#8a6900" stroke-width="4" stroke-linecap="round"/>
 </svg>
